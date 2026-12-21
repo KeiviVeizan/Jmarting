@@ -4,6 +4,6 @@ import sitemap from '@astrojs/sitemap';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://jmarting.netlify.app/',
+  site: 'https://www.jmarting.com',
   integrations: [sitemap()],
 });

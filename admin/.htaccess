@@ -1,0 +1,5 @@
+# Bloquear acceso directo a includes y configuración
+<FilesMatch "^(config(\.example)?\.php|README\.md)$">
+  Require all denied
+</FilesMatch>
+Options -Indexes

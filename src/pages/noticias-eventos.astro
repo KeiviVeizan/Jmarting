@@ -40,21 +40,7 @@ const MoreInformationNotice = [
 ];
 ---
 
-<html lang="es">
-	<head>
-		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<link rel="icon" type="image/png+xml" href="/logo-simple.webp" />
-		<link rel="preconnect" href="https://fonts.googleapis.com" />
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-		<link
-			href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bebas+Neue&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
-			rel="stylesheet"
-		/>
-		<title>Noticias y Eventos</title>
-	</head>
-	<body>
-		<BaseLayout>
+<BaseLayout title="Noticias y Eventos" description="Eventos, congresos y simposios de radiología e imagenología médica en Bolivia con participación de Importadora Marting.">
 			<Encabezado
 				image="/images/noticias-section.webp"
 				title="NOTICIAS Y EVENTOS"
@@ -75,7 +61,9 @@ const MoreInformationNotice = [
 								</div>
 								<img
 									src={notice.image}
-									alt="Imagen de la noticia"
+									alt=""
+									loading="lazy"
+									decoding="async"
 								/>
 							</div>
 						))
@@ -83,8 +71,6 @@ const MoreInformationNotice = [
 				</article>
 			</section>
 		</BaseLayout>
-	</body>
-</html>
 <style>
 	body h2 {
 		text-align: center;

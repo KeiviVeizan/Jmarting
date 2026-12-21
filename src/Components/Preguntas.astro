@@ -39,12 +39,27 @@ const PreguntasFrecuentes = [
     {
       PreguntasFrecuentes.map((item) => (
         <div class="faq-item" data-id={item.id}>
-          <div class="faq-question" data-id={item.id}>
-            <span>{item.pregunta}</span>
-            <span class="icon">+</span>
-          </div>
-          <div class="faq-answer">
-            <p>{item.respuesta}</p>
+          <h3 class="faq-heading">
+            <button
+              type="button"
+              class="faq-question"
+              id={`faq-pregunta-${item.id}`}
+              aria-expanded="false"
+              aria-controls={`faq-respuesta-${item.id}`}
+            >
+              <span>{item.pregunta}</span>
+              <span class="icon" aria-hidden="true">+</span>
+            </button>
+          </h3>
+          <div
+            class="faq-answer"
+            id={`faq-respuesta-${item.id}`}
+            role="region"
+            aria-labelledby={`faq-pregunta-${item.id}`}
+          >
+            <div class="faq-answer-inner">
+              <p>{item.respuesta}</p>
+            </div>
           </div>
         </div>
       ))
@@ -106,7 +121,15 @@ const PreguntasFrecuentes = [
     border-color: #3e458d;
     box-shadow: 0 4px 12px rgba(62, 69, 141, 0.1);
   }
+  .faq-heading {
+    margin: 0;
+    font-size: inherit;
+  }
   .faq-question {
+    width: 100%;
+    border: 0;
+    text-align: left;
+    font-size: 1rem;
     background-color: transparent;
     color: white;
     padding: 1rem;
@@ -125,12 +148,16 @@ const PreguntasFrecuentes = [
   }
   .faq-answer {
     background-color: #f9f9f9;
-    max-height: 0;
-    overflow: hidden;
-    transition:
-      max-height 0.3s ease,
-      padding 0.3s ease;
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.3s ease;
     padding: 0 1rem;
+  }
+  .faq-answer-inner {
+    min-height: 0;
+    overflow: hidden;
+    visibility: hidden;
+    transition: visibility 0.3s;
   }
   .faq-answer p {
     padding: 1rem 0;
@@ -139,8 +166,10 @@ const PreguntasFrecuentes = [
     font-weight: 300;
   }
   .faq-item.active .faq-answer {
-    max-height: 200px;
-    padding: 0 1rem;
+    grid-template-rows: 1fr;
+  }
+  .faq-item.active .faq-answer-inner {
+    visibility: visible;
   }
   .faq-item.active .icon {
     transform: rotate(45deg);
@@ -153,19 +182,21 @@ const PreguntasFrecuentes = [
   }
 </style>
 
-<script is:inline>
-  document.addEventListener("DOMContentLoaded", () => {
-    const items = document.querySelectorAll(".faq-item");
+<script>
+  const items = document.querySelectorAll<HTMLElement>(".faq-item");
 
-    items.forEach((item) => {
-      const question = item.querySelector(".faq-question");
-
-      question.addEventListener("click", () => {
-        items.forEach((el) => {
-          if (el !== item) el.classList.remove("active");
-        });
-        item.classList.toggle("active");
+  items.forEach((item) => {
+    const question = item.querySelector<HTMLButtonElement>(".faq-question");
+    question?.addEventListener("click", () => {
+      const willOpen = !item.classList.contains("active");
+      items.forEach((el) => {
+        el.classList.remove("active");
+        el.querySelector(".faq-question")?.setAttribute("aria-expanded", "false");
       });
+      if (willOpen) {
+        item.classList.add("active");
+        question.setAttribute("aria-expanded", "true");
+      }
     });
   });
 </script>

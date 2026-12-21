@@ -1,0 +1,104 @@
+/*
+  Estilos de la rejilla y tarjeta de producto.
+  Los usan /Productos/[id] (sitio) y la vista previa del panel /admin, para que se vean idénticos.
+*/
+.catalogo-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem;
+}
+.producto-card {
+  position: relative;
+  width: 300px;
+  min-height: 500px;
+  border: 1px solid #ccc;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 1rem;
+  background: #fff;
+  font-family: "Lato", sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+/* Animación al entrar en pantalla (solo en el sitio; el panel no la usa) */
+.catalogo-grid.con-animacion .producto-card {
+  view-timeline-name: --card;
+  view-timeline-axis: block;
+  animation-timeline: --card;
+  animation-name: producto-show;
+  animation-range: entry 25% cover 50%;
+  animation-fill-mode: both;
+}
+.producto-card img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1/1;
+  object-fit: contain;
+}
+.producto-card h2 {
+  margin-top: 1rem;
+  font-size: 1.17rem;
+  font-weight: 900;
+  min-height: 3rem;
+  display: flex;
+  align-items: center;
+}
+.producto-card p {
+  font-weight: 300;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: unset;
+  text-align: justify;
+}
+.producto-card.full-content p {
+  overflow: visible;
+  display: block;
+}
+.producto-card a {
+  display: inline-block;
+  margin-top: auto;
+  color: #3e458d;
+  text-decoration: underline;
+  transition: color 0.5s;
+}
+.producto-card a:hover {
+  color: #da3a32;
+}
+.producto-card .badge {
+  position: absolute;
+  top: 1.5rem;
+  left: 1.5rem;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  background: #da3a32;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+.producto-card .notify {
+  display: flex;
+  flex-direction: column;
+  margin-top: auto;
+  padding: 0.8rem 1rem;
+  border-radius: 0.8rem;
+  background: #f0f2ff;
+  color: #3e458d;
+  font-weight: 700;
+}
+.producto-card .notify small {
+  font-weight: 400;
+  font-size: 0.8rem;
+}
+@keyframes producto-show {
+  from { opacity: 0; scale: 25%; }
+  to { opacity: 1; scale: 100%; }
+}

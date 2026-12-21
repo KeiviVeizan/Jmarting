@@ -1,10 +1,11 @@
 ---
 import Preguntas from "../Components/Preguntas.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
+import { imageSize } from "../utils/imageSize";
 const MoreInformationHome = [
 	{
 		id: 1,
-		title: " Somos representante para Bolivia de Guerbert y Liebel Flarsheim",
+		title: " Somos representante para Bolivia de Guerbet y Liebel-Flarsheim",
 		description:
 			"La excelencia en imagenología comienza con un contraste de confianza. En Importadora Marting trabajamos con Guerbet, una de las líneas líderes en medios de contraste radiológico, seleccionada por su enfoque en calidad y control. A la par, desarrollamos nuestras líneas farma —antigripales, antibióticos y oncológicos— para apoyar el abastecimiento responsable y oportuno en Bolivia.",
 		image: "/images/Acerca-de-nosotros.webp",
@@ -86,30 +87,34 @@ const MoreInformationHome2 = [
 		Link: [{ name: "Ver Productos", href: "/Productos/SaludMujer" }],
 	},
 ];
+const withSize = async <T extends { image: string }>(items: T[]) =>
+	Promise.all(items.map(async (i) => ({ ...i, size: await imageSize(i.image) })));
+const infoHome = await withSize(MoreInformationHome);
+const serviciosHome = await withSize(MoreInformationHome2);
+
+const organizationLd = {
+	"@context": "https://schema.org",
+	"@type": "Organization",
+	name: "Marting SRL",
+	alternateName: "Importadora Marting",
+	url: "https://www.jmarting.com",
+	logo: "https://www.jmarting.com/logo-principal.webp",
+	description:
+		"Importadora de medios de contraste radiológico, productos farmacéuticos, viscosuplementación y equipos para imagenología médica en Bolivia.",
+	address: {
+		"@type": "PostalAddress",
+		streetAddress: "Achumani, Calle 43 Jerenku, Calle 1, Casa 20",
+		addressLocality: "La Paz",
+		addressCountry: "BO",
+	},
+	telephone: "+591-2-2711554",
+	sameAs: ["https://www.instagram.com/synolisvabolivia"],
+};
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="preconnect" href="https://fonts.googleapis.com" />
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-		<link
-			href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bebas+Neue&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
-			rel="stylesheet"
-		/>
-		<link rel="icon" type="image/png+xml" href="/logo-simple.webp" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<meta
-			name="description"
-			content="Somos importadora Marting y te traemos equipos y medios de contraste radiológico, productos de alta calidad para Imagenología Médica en Bolivia."
-		/>
-		<title>Importadora Marting</title>
-	</head>
-	<body>
-		<BaseLayout>
+<BaseLayout title="Importadora Marting" jsonLd={organizationLd} description="Somos importadora Marting y te traemos equipos y medios de contraste radiológico, productos de alta calidad para Imagenología Médica en Bolivia.">
 			<section class="inicio">
-				<img src="/images/image-principal.webp" alt="imagen" />
+				<img src="/images/image-principal.webp" alt="" width="1536" height="1024" fetchpriority="high" decoding="async" />
 				<div class="inicio-overlay"></div>
 				<div class="inicio-content">
 					<h1>Marting SRL</h1>
@@ -127,31 +132,28 @@ const MoreInformationHome2 = [
 			<section>
 				<article class="section1-information-home">
 					{
-						MoreInformationHome.map((home) => (
+						infoHome.map((home) => (
 							<div
 								class={`home-information home-information${home.id} ${home.id % 2 !== 0 ? 'animate-slide-left' : 'animate-slide-right'}`}
 							>
 								<div class="home-information-text">
-									<h3>{home.title}</h3>
+									<h2>{home.title}</h2>
 									<p>{home.description}</p>
 								</div>
-								<img src={home.image} alt=""  />
+								<img src={home.image} alt="" width={home.size?.width} height={home.size?.height} loading="lazy" decoding="async" />
 							</div>
 						))
 					}
 				</article>
 			</section>
 			<section class="section-dos animate-card">
-				<h2 class="animate-title">Nuestro Productos Para Los siguientes Servicios<span class="title-line"></span></h2>
+				<h2 class="animate-title">Nuestros Productos para los Siguientes Servicios<span class="title-line"></span></h2>
 				<article class="section2-home">
 					{
-						MoreInformationHome2.map((home2) => (
+						serviciosHome.map((home2) => (
 							<article class={` card-home card-home${home2.id}`}>
 								<div class="face front">
-									<img
-										src={home2.image}
-										alt="Imagen del producto"
-									/>
+									<img src={home2.image} alt="" width={home2.size?.width} height={home2.size?.height} loading="lazy" decoding="async" />
 									<h3>{home2.title}</h3>
 								</div>
 								<div class="face back">
@@ -176,8 +178,6 @@ const MoreInformationHome2 = [
 			</section>
 			<Preguntas />
 		</BaseLayout>
-	</body>
-</html>
 <style>
 	body {
 		background: #f2f2f2;
@@ -267,7 +267,7 @@ const MoreInformationHome2 = [
 		align-items: center;
 		margin: 2rem 0rem;
 	}
-	.home-information h3 {
+	.home-information h2 {
 		font-family: "Lato", sans-serif;
 		font-weight: 900;
 		font-size: 1.5rem;
@@ -287,6 +287,7 @@ const MoreInformationHome2 = [
 		animation-fill-mode: both;
 	}
 	.home-information img {
+		height: auto;
 		width: 18rem;
 		border-radius: 1rem;
 		box-shadow: 10px 10px 20px #3e458d;
@@ -447,10 +448,12 @@ const MoreInformationHome2 = [
 		-webkit-line-clamp: 6;
 		text-align: justify;
 	}
-	.card-home:hover .front {
+	.card-home:hover .front,
+	.card-home:focus-within .front {
 		transform: perspective(600px) rotateY(180deg);
 	}
-	.card-home:hover .back {
+	.card-home:hover .back,
+	.card-home:focus-within .back {
 		transform: perspective(600px) rotateY(360deg);
 	}
 
@@ -533,7 +536,7 @@ const MoreInformationHome2 = [
 		.home-information-text {
 			width: 40%;
 		}
-		.home-information-text h3 {
+		.home-information-text h2 {
 			font-size: 2rem;
 		}
 		.home-information-text p {

@@ -4,14 +4,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 
 const { title = 'Default Title' } = Astro.props;
 ---
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Profesional de Salud</title>
-</head>
-<body>
-  <BaseLayout>
+<BaseLayout title="Formulario para profesionales de salud" description="Formulario de farmacovigilancia para profesionales de la salud: notifica sospechas de reacciones adversas a productos Marting.">
     <Encabezado image="/images/farmacovigilancia-section.webp" title="PROFESIONAL DE SALUD"/>
     <section class="form-profesiona">
       <h2>NOTIFICACION DE SOSPECHA DE REACCIONES ADVERSAS A MEDICAMENTOS PARA PROFESIONALES DE SALUD - CONFIDENCIAL</h2>
@@ -258,8 +251,6 @@ const { title = 'Default Title' } = Astro.props;
       </form>
     </section>
   </BaseLayout>
-</body>
-</html>
 <style>
 *{
   box-sizing: border-box;

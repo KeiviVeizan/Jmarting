@@ -4,15 +4,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 
 
 ---
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="icon" type="image/png+xml" href="/logo-simple.webp" />
-  <title>Reporte de Efectos del Producto</title>
-</head>
-<body>
-  <BaseLayout>
+<BaseLayout title="Reporte de efectos del producto" description="Formulario de farmacovigilancia para que los pacientes reporten efectos adversos de productos comercializados por Marting.">
     <Encabezado image="/images/farmacovigilancia-section.webp" title="EFECTOS DEL PRODUCTO"/>
     <section class="form-wrapper">
         <h2>Formularios Para Pacientes</h2>
@@ -72,8 +64,6 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
         </form>
     </section>
 </BaseLayout>
-</body>
-</html>
 <style>
 * {
   box-sizing: border-box;

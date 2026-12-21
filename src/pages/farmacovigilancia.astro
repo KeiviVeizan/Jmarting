@@ -35,33 +35,26 @@ const MoreInformationForm = [
   }
 ]
 ---
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <link rel="icon" type="image/png+xml" href="/logo-simple.webp" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Farmacovigilancia</title>
-</head>
-<body>
-    <BaseLayout>
+<BaseLayout title="Farmacovigilancia" description="Reporta efectos adversos de productos, accede a los formularios de farmacovigilancia para pacientes, profesionales de salud y empresas médicas de Marting.">
     <Encabezado image="/images/farmacovigilancia-section.webp" title="FARMACOVIGILANCIA"/>
     <section class="farma-inf animate-card">
-      {MoreInformationForm.map((form)=>(
-        <a href={form.link} class="inf-link" target={form.link === "https://www.agemed.gob.bo/#farmacovigilancia/contenido"? "_blank" : "_self"}rel={form.link === "https://www.agemed.gob.bo/#farmacovigilancia/contenido" ? "noopener noreferrer" : undefined}>
+      {MoreInformationForm.map((form)=>{
+        const external = form.link.startsWith("http");
+        return (
+        <a href={form.link} class="inf-link" target={external ? "_blank" : undefined} rel={external ? "noopener noreferrer" : undefined}>
           <article class={` inf-farma card-home inf-farma${form.id}`}>
-            <img src={form.image} alt="Imagen de formulario">
+            <img src={form.image} alt="" loading="lazy" decoding="async">
             <div class="form-before"></div>
             <div class="form-title">
-             <h3>{form.title}</h3>
+             <h2>{form.title}</h2>
             </div>
           </article>
         </a>
-      ))
+        );
+      })
       }
     </section>
     </BaseLayout>
-</body>
-</html>
 <style>
   .farma-inf{
     display: flex;
@@ -131,7 +124,7 @@ const MoreInformationForm = [
     justify-content: center;
     text-align: center;
   }
-  .form-title h3{
+  .form-title h2{
     color: white;
     font-size: 2rem;
     font-family: "Bebas Neue", sans-serif;
