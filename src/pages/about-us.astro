@@ -28,26 +28,31 @@ const MoreInformationAboutUs = [
 const InformationAfiliados = [
     {
         id: 1,
+        name: "Guerbet",
         image: "/images/logo-guerbet.webp",
         link: "https://www.guerbet.com/",
     },
     {
         id: 2,
+        name: "Aptissen",
         image: "/images/logo-aptissen.webp",
         link: "https://www.aptissen.com/",
     },
     {
         id: 3,
+        name: "MHJ Pharma",
         image: "/images/logo-mhj.webp",
         link: "https://mhjpharma.com/",
     },
     {
         id: 4,
+        name: "Farmavone",
         image: "/images/logo-farmavone.webp",
         link: "https://farmavone.com.py/en/",
     },
     {
         id: 5,
+        name: "Temis Lostaló",
         image: "/images/logo-temi.webp",
         link: "https://www.temislostalo.com.ar/",
     },
@@ -168,21 +173,7 @@ const InformationTeamWork = [
 ];
 ---
 
-<html lang="es">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <link rel="icon" type="image/png+xml" href="/logo-simple.webp" />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-        <link
-            href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bebas+Neue&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
-            rel="stylesheet"
-        />
-        <title>Acerca de Nosotros</title>
-    </head>
-    <body>
-        <BaseLayout>
+<BaseLayout title="Acerca de Nosotros" description="Conoce la historia, misión y visión de Marting SRL, empresa boliviana desde 2006 en medios de contraste radiológico, productos farmacéuticos y equipos médicos.">
             <Encabezado
                 image="/images/Acerca-de-nosotros.webp"
                 title="ACERCA DE NOSOTROS"
@@ -192,13 +183,15 @@ const InformationTeamWork = [
                     MoreInformationAboutUs.map((about) => (
                         <article class={`about-inf about-inf${about.id} ${about.id % 2 !== 0 ? 'animate-slide-left' : 'animate-slide-right'}`}>
                             <div class="about-inf-text">
-                                <h3>{about.title}</h3>
+                                <h2>{about.title}</h2>
                                 <p>{about.descrition}</p>
                             </div>
                             <img
                                 src={about.image}
-                                alt="Imagen de Acerca de Nosotros"
-                                                            />
+                                alt=""
+                                loading="lazy"
+                                decoding="async"
+                            />
                         </article>
                     ))
                 }
@@ -211,10 +204,12 @@ const InformationTeamWork = [
                             <div
                                 class={`afiliados-inf card-home afiliados-inf${afiliados.id}`}
                             >
-                                <a href={afiliados.link} target="_blank">
+                                <a href={afiliados.link} target="_blank" rel="noopener noreferrer" aria-label={`${afiliados.name} (se abre en una pestaña nueva)`}>
                                     <img
                                         src={afiliados.image}
-                                        alt="Imagen de Las empresas afiliadas"
+                                        alt={`Logo de ${afiliados.name}`}
+                                        loading="lazy"
+                                        decoding="async"
                                     />
                                 </a>
                             </div>
@@ -246,8 +241,6 @@ const InformationTeamWork = [
         </section>
         -->
         </BaseLayout>
-    </body>
-</html>
 <style>
     body {
         background: #f2f2f2;
@@ -266,7 +259,7 @@ const InformationTeamWork = [
         align-items: center;
         margin: 2rem 0rem;
     }
-    .about-inf h3 {
+    .about-inf h2 {
         font-family: "Lato", sans-serif;
         font-weight: 900;
         color: #3e458d;
@@ -505,7 +498,7 @@ const InformationTeamWork = [
         .about-inf-text {
             width: 40%;
         }
-        .about-inf-text h3 {
+        .about-inf-text h2 {
             font-size: 2rem;
         }
         .about-inf-text p {

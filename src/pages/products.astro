@@ -1,66 +1,39 @@
 ---
+import { getCollection } from "astro:content";
 import Encabezado from "../Components/Encabezado.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
+import { imageSize } from "../utils/imageSize";
 
-const MoreInformationProduct = [
-  {
-    id:1,
-    image:"/images/logo-guerbet.webp",
-    link:"/Productos/guerbet"
-  },
-  {
-    id:2,
-    image:"/images/logo-aptissen.webp",
-    link:"/Productos/aptissen"
-  },
-  {
-    id:3,
-    image:"/images/logo-temi.webp",
-    link:"/Productos/termis"
-  },
-  {
-    id:4,
-    image:"/logo-principal.webp",
-    link:"/Productos/farmavone"
-  },
-  {
-    id:5,
-    image:"/images/logo-mhj.webp",
-    link:"/Productos/mhj"
-  },{
-    id:6,
-    image:"/images/equipos-medicos.webp",
-    link:"/Productos/EquiposMedicos"
-  }
-]
-
-
-const { title = 'Default Title' } = Astro.props;
+const lineas = (await getCollection("lineas")).filter((l) => l.data.enListado && l.data.logo);
+const productos = await Promise.all(
+  lineas.map(async (l) => ({
+    nombre: l.data.nombre,
+    slug: l.data.slug,
+    logo: l.data.logo!,
+    size: await imageSize(l.data.logo!),
+  }))
+);
 ---
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <link rel="icon" type="image/png+xml" href="/logo-simple.webp" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Productos</title>
-</head>
-<body>
-    <BaseLayout>
-        <Encabezado image="/images/product-section.webp" title="PRODUCTOS"/>
-        <section class="product-inf animate-card">
-          {MoreInformationProduct.map((product)=>(
-            <a href={product.link} class="inf-link">
-              <article class={` inf-product card-home inf-product${product.id}`}>
-                <img src={product.image} alt="Imagen de formulario">
-                <div class="product-before"></div>
-              </article>
-            </a>
-          ))
-          }
-    </section>
-    </BaseLayout>
-</body>
-</html>
+<BaseLayout title="Productos" description="Catálogo de Marting: medios de contraste Guerbet, viscosuplementación Aptissen, productos farmacéuticos MHJ y Farmavone, y equipos médicos para imagenología en Bolivia.">
+  <Encabezado image="/images/product-section.webp" title="PRODUCTOS" />
+  <section class="product-inf animate-card" aria-label="Líneas de productos">
+    {productos.map((product, i) => (
+      <a href={`/Productos/${product.slug}`} class="inf-link">
+        <article class={`inf-product card-home inf-product${i + 1}`}>
+          <img
+            src={product.logo}
+            alt={`Ver productos ${product.nombre}`}
+            width={product.size?.width}
+            height={product.size?.height}
+            loading="lazy"
+            decoding="async"
+          />
+          <div class="product-before"></div>
+        </article>
+      </a>
+    ))}
+  </section>
+</BaseLayout>
 <style>
   .product-inf{
     display: flex;
@@ -149,7 +122,7 @@ const { title = 'Default Title' } = Astro.props;
     }
   }
     @media(min-width:425px){
-    .inf-product, .inf-product a|{
+    .inf-product{
       width: 22rem;
     }
   }

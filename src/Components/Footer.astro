@@ -1,15 +1,15 @@
 ---
+import { getCollection } from "astro:content";
+
+const lineasListado = (await getCollection("lineas"))
+    .filter((l) => l.data.enListado)
+    .map((l) => ({ name: l.data.nombre, href: `/Productos/${l.data.slug}` }));
+
 const footerInformationRigth = [
     {
         id: 1,
         title: 'Productos',
-        options: [
-            {name: "Guerbet", href: "/Productos/guerbet"},
-            {name: "Aptissen", href: "/Productos/aptissen"},
-            {name: "Mhj", href: "/Productos/mhj"},
-            {name: "Farmavone", href:"/Productos/farmavone"},
-            {name: "Temistac", href:"/Productos/termis"},
-        ]
+        options: lineasListado
     },
     {
         id: 2,
@@ -26,38 +26,30 @@ const footerInformationRigth = [
         title: 'Compañía',
         options: [
             {name: "Acerca de Nosotros" , href:"/about-us"},
-            {name: "Noticias y Eventos", href:"/notice&events"},
+            {name: "Noticias y Eventos", href:"/noticias-eventos"},
         ]
     }
 ];
 ---
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>footer</title>
-</head>
-<body>
-  <footer class="footer-main">
+<footer class="footer-main">
     <hr>
     <div class="animate-footer">
         <div class="footer-left">
-            <img src="/logo-principal.webp" alt="Logo-Jmarting">
+            <img src="/logo-principal.webp" alt="Importadora Marting" width="192" height="46" loading="lazy">
             <p>
-                Trabajamos con empresas reconocidas alrededor del mundo para garatizar la calidad y variedad.
+                Trabajamos con empresas reconocidas alrededor del mundo para garantizar la calidad y variedad.
             </p>
-            <ul>
-                <li><a href="https://www.instagram.com/synolisvabolivia?igsh=MXUwdnlkaWlxaDdvMw==" target="_blank"><img src="/images/logo-instagram.svg" alt="Instagram"></a></li>
-                <li><a href="/" target="_blank"><img src="/images/logo-linkedin.svg" alt="Linkeding"></a></li>
-                <li><a href="https://wa.me/59177552039?text=Hola,%20quiero%20comunicarme%20con...%20para..." target="_blank"><img src="/images/logo-whatsapp.svg" alt="Whatsapp"></a></li>
-                <li><a href="https://www.tiktok.com/@portal.del.corazon?_r=1&_t=ZM-910nv23MA3g" target="_blank"><img src="/images/tiktok-img.webp" alt="TikTok"></a></li>
+            <ul aria-label="Redes sociales">
+                <li><a href="https://www.instagram.com/synolisvabolivia?igsh=MXUwdnlkaWlxaDdvMw==" target="_blank" rel="noopener noreferrer"><img src="/images/logo-instagram.svg" alt="Instagram (se abre en una pestaña nueva)" width="24" height="24"></a></li>
+                <li><a href="https://wa.me/59177552039?text=Hola,%20quiero%20comunicarme%20con...%20para..." target="_blank" rel="noopener noreferrer"><img src="/images/logo-whatsapp.svg" alt="WhatsApp (se abre en una pestaña nueva)" width="24" height="24"></a></li>
+                <li><a href="https://www.tiktok.com/@portal.del.corazon?_r=1&_t=ZM-910nv23MA3g" target="_blank" rel="noopener noreferrer"><img src="/images/tiktok-img.webp" alt="TikTok (se abre en una pestaña nueva)" width="24" height="24"></a></li>
             </ul>
         </div>
-        <div class="footer-rigth">
+        <nav class="footer-rigth" aria-label="Enlaces del sitio">
             <div class="information-rigth">
                 {footerInformationRigth.map((footer) =>(
                     <div class={`footer-rigth-inf footer-rigth-inf${footer.id}`}>
-                        <h3>{footer.title}</h3>
+                        <h2>{footer.title}</h2>
                         <div class="description-right">
                             <ul>
                                 {
@@ -74,11 +66,9 @@ const footerInformationRigth = [
 
                 }
             </div>
-        </div>
+        </nav>
     </div>
   </footer>
-</body>
-</html>
 <style>
     hr{
         width: 100%;
@@ -138,7 +128,8 @@ const footerInformationRigth = [
     .footer-rigth-inf a:hover::before {
         width: 100%;
     }
-    .footer-rigth-inf h3{
+    .footer-rigth-inf h2{
+        font-size: 1.17rem;
         color: #3E458D;
     }
     .footer-left{

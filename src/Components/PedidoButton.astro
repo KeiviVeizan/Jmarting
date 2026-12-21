@@ -1,22 +1,13 @@
 ---
 
 ---
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Title</title>
-</head>
-<body>
-  <a href="https://wa.me/59177552039?text=Hola,%20quiero%20hacer%20un%20pedido"
-   class="pedido-float" target="_blank" rel="noopener noreferrer">
+<a href="https://wa.me/59177552039?text=Hola,%20quiero%20hacer%20un%20pedido"
+   class="pedido-float" target="_blank" rel="noopener noreferrer" aria-label="Hacer pedido por WhatsApp (se abre en una pestaña nueva)">
   <div class="pedido-icon">
-    <img src="/logo-pedido.webp" alt="Logo de Hacer pedido">
+    <img src="/logo-pedido.webp" alt="" width="70" height="50">
   </div>
-  <span class="pedido-label">Hacer Pedido</span>
+  <span class="pedido-label" aria-hidden="true">Hacer Pedido</span>
 </a>
-</body>
-</html>
 <style>
     .pedido-float {
   position: fixed;
@@ -64,7 +55,8 @@
   font-weight: 700;
 }
 
-.pedido-float:hover .pedido-label {
+.pedido-float:hover .pedido-label,
+.pedido-float:focus-visible .pedido-label {
   opacity: 1;
   transform: translateX(0);
 }
@@ -101,7 +93,7 @@
 </style>
 <script>
   // Mostrar el mensaje automáticamente cada 10s durante 3s
-  setInterval(() => {
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) setInterval(() => {
     const label = document.querySelector('.pedido-label') as HTMLElement;
     if (label) {
       label.style.opacity = "1";

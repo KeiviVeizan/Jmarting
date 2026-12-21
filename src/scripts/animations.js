@@ -8,11 +8,14 @@ function animateHeroTitle() {
   if (!h1) return;
 
   const text = h1.textContent || '';
+  // El texto completo queda disponible para lectores de pantalla; las letras sueltas se ocultan
+  h1.setAttribute('aria-label', text.trim());
   h1.innerHTML = '';
 
   text.split('').forEach((char) => {
     const span = document.createElement('span');
     span.className = 'split-letter';
+    span.setAttribute('aria-hidden', 'true');
     span.textContent = char === ' ' ? '\u00A0' : char;
     h1.appendChild(span);
   });
@@ -282,6 +285,12 @@ function createScrollObserver() {
 // INICIALIZAR TODO
 // ============================================
 function init() {
+  // Avisa al layout de que las animaciones arrancaron (si no, el layout muestra todo)
+  window.__animReady = true;
+
+  // Respetar la preferencia del usuario de reducir el movimiento
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
   animateHeroTitle();
   animateHeroZoom();
   animateNavbar();

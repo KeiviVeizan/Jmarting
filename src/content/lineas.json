@@ -1,0 +1,540 @@
+[
+  {
+    "id": "guerbet",
+    "slug": "guerbet",
+    "nombre": "Guerbet",
+    "titulo": "Productos Guerbet",
+    "descripcion": "Medios de contraste radiológico Guerbet en Bolivia: Optiray, Dotarem, Xenetix, Lipiodol, jeringas prellenadas y consumibles para tomografía y resonancia.",
+    "imagenEncabezado": "/images/product-section.webp",
+    "logo": "/images/logo-guerbet.webp",
+    "enListado": true,
+    "mostrarEnlaces": true,
+    "productos": [
+      {
+        "titulo": "Jeringa Prellenada",
+        "descripcion": "Las jeringas prellenadas Guerbet están diseñadas para ofrecer la máxima seguridad, precisión y eficiencia en los procedimientos de diagnóstico por imagen. Estas jeringas listas para usar contienen medios de contraste o soluciones de cloruro de sodio al 0,9 %, destinadas a su utilización con inyectores automáticos en tomografía computarizada (CT), resonancia magnética (MRI) y otros estudios radiológicos.",
+        "imagen": "/images/guerbet/Jeringa-prellenada-350.webp",
+        "link": "https://chile.guerbet.com/es-cl/products-solutions/contrast-agents/optirayr"
+      },
+      {
+        "titulo": "OptiRay 320",
+        "descripcion": "Optiray 320 es un medio de contraste radiológico no iónico a base de ioversol (68 %), equivalente a 320 mg de yodo por mililitro. Desarrollado por Guerbet, ofrece una excelente calidad de imagen y una alta tolerabilidad para el paciente en estudios diagnósticos por rayos X.",
+        "imagen": "/images/guerbet/optiray320.webp",
+        "link": "https://chile.guerbet.com/es-cl/products-solutions/contrast-agents/optirayr"
+      },
+      {
+        "titulo": "Lipiodol® Ultra Fluido",
+        "descripcion": "Ésteres etílicos yodados de ácidos grasos de aceite de semilla de amapola. Lipiodol® Ultra Fluid, descubierto por Marcel Guerbet en 1901, fue el primer agente de contraste yodado lanzado en el mundo. Se utilizó por primera vez en radiología en Francia en 1921. Actualmente, Lipiodol® Ultra Fluid se utiliza principalmente en radiología intervencionista y salud de la mujer. Lipiodol® Ultra Fluid está disponible en 47 países.",
+        "imagen": "/images/lipiodol-1.webp",
+        "link": "https://www.guerbet.com/products-solutions/pharmaceutical-drugs/lipiodolr-ultra-fluid"
+      },
+      {
+        "titulo": "OPTIRAY 350",
+        "descripcion": "Optiray 350 de Guerbet es un medio de contraste iodado no iónico de baja osmolaridad (ioversol) con 350 mg de yodo orgánicamente unido por mL, diseñado para estudios angiográficos y de tomografía computarizada (TC), proporcionando imágenes nítidas del sistema vascular y de los órganos internos. Se presenta en soluciones inyectables en diferentes volúmenes (50, 75, 100, 125, 200 y 500 mL), en frascos y jeringas precargadas, para uso exclusivo por profesionales de la salud",
+        "imagen": "/images/guerbet/optiray350.webp",
+        "link": "https://chile.guerbet.com/es-cl/products-solutions/contrast-agents/optirayr"
+      },
+      {
+        "titulo": "OPTIRAY 300",
+        "descripcion": "Optiray 300 de Guerbet es un medio de contraste iodado no iónico de baja osmolaridad (ioversol) con 300 mg de yodo orgánicamente unido por mL, utilizado en estudios de rayos X y tomografía computarizada (TC) para mejorar la visualización de vasos sanguíneos y órganos internos. Gracias a su buena tolerabilidad y a la calidad de imagen que ofrece, es una herramienta clave en el diagnóstico por imagen y debe ser administrado exclusivamente por profesionales de la salud.",
+        "imagen": "/images/guerbet/optiray300.webp",
+        "link": "https://chile.guerbet.com/es-cl/products-solutions/contrast-agents/optirayr"
+      },
+      {
+        "titulo": "DOTAREM",
+        "descripcion": "Dotarem es un medio de contraste paramagnético a base de gadolinio (ácido gadotérico) utilizado en estudios de resonancia magnética (RM). Permite una mejor visualización de estructuras vasculares y tejidos blandos, ofreciendo imágenes claras y de alta calidad para el diagnóstico. Es una solución inyectable estéril, lista para usar en distintas presentaciones de volumen, y su administración debe ser realizada únicamente por profesionales de la salud debidamente capacitados.",
+        "imagen": "/images/guerbet/Dotarem.webp",
+        "link": "https://chile.guerbet.com/es-cl/products-solutions/contrast-agents/dotaremr"
+      },
+      {
+        "titulo": "XENETIX",
+        "descripcion": "Xenetix es un medio de contraste radiológico iodado (iobitridol), hidrosoluble, no iónico y de baja osmolaridad, utilizado en estudios de rayos X y tomografía para visualizar con mayor claridad vasos sanguíneos, riñones, vías urinarias, corazón y otras estructuras del cuerpo. Mejora el contraste de las imágenes, permitiendo definir mejor los contornos de órganos y lesiones, y se administra exclusivamente por profesionales de la salud en procedimientos diagnósticos.",
+        "imagen": "/images/guerbet/xenit.webp",
+        "link": "https://chile.guerbet.com/es-cl/products-solutions/contrast-agents/xenetixr"
+      },
+      {
+        "titulo": "Jeringa Prellenada 350",
+        "descripcion": "Optiray 350 es un medio de contraste no iónico y estéril, formulado con ioversol (74 %), equivalente a 350 mg de yodo por mililitro, desarrollado por Guerbet, líder mundial en soluciones de imagen médica. Su presentación en jeringas prellenadas listas para usar ofrece máxima seguridad, precisión y eficiencia en estudios radiológicos.",
+        "imagen": "/images/guerbet/jeringa-prellenada.webp",
+        "link": "https://neotecnia.mx/products/jeringa-prellenada-inyector-optiray-350-125-ml-no-ionico-medio-de-contraste-para-imagenes-medicas?srsltid=AfmBOoq3LQCN8qlaKund1myB3Huqwd-h446-Be82IvJuq8BWKiND-Do5"
+      },
+      {
+        "titulo": "SINGLE CT SYRINGE",
+        "descripcion": "Jeringa de 200 ml con pico de llenado, diseñada para inyectores de tomografía computarizada. Soporta hasta 350 PSI de presión, asegurando precisión en la entrega del contraste durante el procedimiento.",
+        "imagen": "/images/guerbet/singlect.webp",
+        "link": "https://go.guerbet.com/l/709593/2022-07-07/33y6sr"
+      },
+      {
+        "titulo": "SINGLE CT SYRINGE WITH TUBING",
+        "descripcion": "Jeringa de 200 ml con un tubo de 150 cm en espiral, diseñada para inyectores de TC. Ofrece una presión máxima de 350 PSI, lo que garantiza seguridad durante la administración de contrastes en estudios de diagnóstico por imagen. Su capacidad y longitud permiten un uso eficiente en procedimientos clínicos.",
+        "imagen": "/images/guerbet/singlect.webp",
+        "link": "https://go.guerbet.com/l/709593/2022-07-07/33y6sr"
+      },
+      {
+        "titulo": "150CM TUBING",
+        "descripcion": "Tubo recto de 150 cm, compatible con CT y MRI. Es libre de DEHP y soporta una presión máxima de 300 PSI. Se utiliza para la conexión segura entre la jeringa y el paciente, garantizando un flujo constante y sin fugas.",
+        "imagen": "/images/guerbet/150.webp",
+        "link": "https://go.guerbet.com/l/709593/2022-07-07/33y6sr"
+      },
+      {
+        "titulo": "DUAL CT SYRINGE, Y-TUBING WITH DUAL CHECK VALVE",
+        "descripcion": "Sistema compuesto por dos jeringas de 200 ml, dos picos de llenado y un tubo en Y de 150 cm en espiral con válvula de doble control. Diseñado para tomografía computarizada, soporta hasta 350 PSI de presión. Su estructura asegura compatibilidad y precisión en la administración del contraste.",
+        "imagen": "/images/guerbet/dual.webp",
+        "link": "https://go.guerbet.com/l/709593/2022-07-07/33y6sr"
+      },
+      {
+        "titulo": "150CM Y-TUBING, 2 CHECK VALVES",
+        "descripcion": "Tubo recto de 150 cm, compatible con CT y MRI. Es libre de DEHP y soporta una presión máxima de 300 PSI. Se utiliza para la conexión segura entre la jeringa y el paciente, garantizando un flujo constante y sin fugas.",
+        "imagen": "/images/guerbet/150y.webp",
+        "link": "https://go.guerbet.com/l/709593/2022-07-07/33y6sr"
+      },
+      {
+        "titulo": "DUAL MULTI-USE CT SYRINGES 24H",
+        "descripcion": "Conjunto de dos jeringas multiuso para CT, con una duración de 24 horas. Cada una tiene capacidad de 200 ml y soporta hasta 350 PSI, ofreciendo eficiencia en entornos hospitalarios de alta demanda.",
+        "imagen": "/images/logo-guerbet.webp",
+        "link": "https://go.guerbet.com/l/709593/2022-07-07/33y6sr"
+      },
+      {
+        "titulo": "SECUFILL",
+        "descripcion": "Línea de paciente de 23 cm con válvula de seguridad de doble nivel, diseñada para CT y MRI. Soporta hasta 350 PSI y está libre de DEHP, garantizando máxima seguridad durante la administración de contrastes.",
+        "imagen": "/images/logo-guerbet.webp",
+        "link": "https://go.guerbet.com/l/709593/2022-07-07/33y6sr"
+      },
+      {
+        "titulo": "SINGLE MR SYRINGE",
+        "descripcion": "Jeringa de 60 ml con pico de llenado, diseñada para resonancia magnética. Soporta hasta 300 PSI de presión, asegurando un suministro de contraste seguro y confiable durante el procedimiento.",
+        "imagen": "/images/logo-guerbet.webp",
+        "link": "https://go.guerbet.com/l/709593/2022-07-07/33y6sr"
+      }
+    ]
+  },
+  {
+    "id": "aptissen",
+    "slug": "aptissen",
+    "nombre": "Aptissen",
+    "titulo": "PRODUCTOS APTISSEN",
+    "descripcion": "Viscosuplementación Aptissen en Bolivia: Synolis VA y Healavis, geles inyectables de ácido hialurónico para el tratamiento del dolor articular.",
+    "imagenEncabezado": "/images/product-section.webp",
+    "logo": "/images/logo-aptissen.webp",
+    "enListado": true,
+    "mostrarEnlaces": true,
+    "productos": [
+      {
+        "titulo": "SYNOLIS VA 40/80",
+        "descripcion": "Es un gel inyectable patentado que contiene ácido hialurónico y sorbitol, y proporciona un alivio rápido del dolor",
+        "imagen": "/images/aptissen-product-1.webp",
+        "link": "https://www.synolis.com/es/"
+      },
+      {
+        "titulo": "SYNOLIS VA 80/160",
+        "descripcion": "SynolisTM es un gel inyectable patentado que contiene ácido hialurónico y sorbitol, y proporciona un alivio rápido del dolor.",
+        "imagen": "/images/aptissen-product-2.webp",
+        "link": "https://www.synolis.com/es/"
+      },
+      {
+        "titulo": "HEALAVIS CLASIC 1%",
+        "descripcion": "es un fármaco intraarticular que proporciona propiedades viscoelásticas al líquido sinovial.",
+        "imagen": "/images/aptissen-product-3.webp",
+        "link": "http://synolis.net/shop/injections/healavis-classic/"
+      }
+    ]
+  },
+  {
+    "id": "termis",
+    "slug": "termis",
+    "nombre": "Temis Lostaló",
+    "titulo": "PRODUCTOS TEMISLOSTALO",
+    "descripcion": "Productos Temis Lostaló en Bolivia: bario en polvo y medios de contraste para estudios radiológicos del aparato digestivo.",
+    "imagenEncabezado": "/images/product-section.webp",
+    "logo": "/images/logo-temi.webp",
+    "enListado": true,
+    "mostrarEnlaces": true,
+    "productos": [
+      {
+        "titulo": "Bario Dif Polvo Citratado",
+        "descripcion": "Bario Dif Polvo Citratado es un medio de contraste radiológico a base de sulfato de bario en polvo que, al mezclarse con agua y beberse, permite visualizar el esófago, estómago e intestino en estudios de rayos X del aparato digestivo.",
+        "imagen": "/images/temis/bario.webp",
+        "link": "https://www.temislostalo.com.ar/"
+      }
+    ]
+  },
+  {
+    "id": "farmavone",
+    "slug": "farmavone",
+    "nombre": "Farmavone",
+    "titulo": "PRODUCTOS MARTING",
+    "descripcion": "Productos farmacéuticos Marting fabricados por Farmavone: antibióticos A+C, cefalexina CFX y más líneas en camino.",
+    "imagenEncabezado": "/images/product-section.webp",
+    "logo": "/logo-principal.webp",
+    "enListado": true,
+    "mostrarEnlaces": false,
+    "productos": [
+      {
+        "titulo": "A+C Suspensión",
+        "descripcion": "A+C Suspensión, un producto producido por Marting y fabricado por Farmavone, es un antibiótico de amplio espectro que combina amoxicilina 400 mg/5 mL y ácido clavulánico 57 mg/5 mL. Está formulado como polvo para preparar 70 mL de suspensión oral e incluye jeringa dosificadora. Su uso está indicado para tratar infecciones causadas por gérmenes sensibles a esta combinación, como otitis, sinusitis, faringoamigdalitis, bronquitis, neumonía, infecciones de piel y tejidos blandos, y del tracto urinario no complicado.",
+        "imagen": "/images/Farmavone/product-1.webp",
+        "link": "https://farmavone.com.py/en/#products"
+      },
+      {
+        "titulo": "A+C Comprimidos 875 x14",
+        "descripcion": "A+C Comprimidos 875 mg/125 mg – Caja x 14, producido por Marting y fabricado por Farmavone, es una presentación de amoxicilina y ácido clavulánico diseñada para tratamientos que requieren más días de terapia continua. Ofrece amplia cobertura frente a bacterias, incluidas las productoras de betalactamasas. Cada comprimido contiene 875 mg de amoxicilina y 125 mg de ácido clavulánico, y está indicado para infecciones respiratorias altas y bajas, urinarias, de piel y tejidos blandos, u otras causadas por gérmenes sensibles. Se presenta en caja con 14 comprimidos recubiertos.",
+        "imagen": "/images/Farmavone/product-2.webp",
+        "link": "https://farmavone.com.py/en/#products"
+      },
+      {
+        "titulo": "A+C Comprimidos 875 x7",
+        "descripcion": "A+C Comprimidos 875 mg/125 mg, un producto producido por Marting y fabricado por Farmavone, es una formulación de amoxicilina y ácido clavulánico en comprimidos recubiertos para adultos y adolescentes. Está indicada para tratar infecciones por microorganismos sensibles, como sinusitis, otitis media, bronquitis crónica exacerbada, neumonía adquirida en la comunidad, infecciones urinarias y de piel y tejidos blandos. Cada comprimido contiene 875 mg de amoxicilina y 125 mg de ácido clavulánico, y se presenta en caja con 7 unidades.",
+        "imagen": "/images/Farmavone/product-3.webp",
+        "link": "https://farmavone.com.py/en/#products"
+      },
+      {
+        "titulo": "CFX Pediátrico 250 mg/5 mL",
+        "descripcion": "CFX Pediátrico 250 es un antibacteriano a base de cefalexina 250 mg/5 mL, cefalosporina de primera generación indicada para el tratamiento de infecciones causadas por microorganismos sensibles, incluyendo infecciones respiratorias, de piel y tejidos blandos, urinarias, dentales, faringitis estreptocócica y otitis media. Su presentación permite preparar 100 mL de suspensión oral e incluye jeringa dosificadora, facilitando una administración precisa de acuerdo con la dosis indicada por el médico. Presentación con sabor limón, especialmente desarrollada para uso pediátrico",
+        "imagen": "/logo-simple.webp"
+      },
+      {
+        "titulo": "CFX Pediátrico 500 mg/5 mL",
+        "descripcion": "CFX Pediátrico 500 contiene cefalexina 500 mg/5 mL en polvo para suspensión oral. Está indicado para el tratamiento de infecciones producidas por microorganismos sensibles, como infecciones de las vías respiratorias superiores e inferiores, piel y tejidos blandos, vías urinarias e infecciones dentales. Su concentración permite administrar la cantidad de cefalexina prescrita utilizando un menor volumen de suspensión respecto a la presentación de 250 mg/5 mL. Se presenta en frasco para preparar 100 mL e incluye jeringa dosificadora para una medición adecuada.",
+        "imagen": "/logo-simple.webp"
+      },
+      {
+        "titulo": "CFX Comprimidos 1 g",
+        "descripcion": "CFX Comprimidos es un antibacteriano de uso sistémico formulado con cefalexina 1 g por comprimido, una cefalosporina de primera generación. Está indicado para el tratamiento de infecciones causadas por microorganismos sensibles, incluyendo infecciones respiratorias, de piel y tejidos blandos, infecciones urinarias no complicadas e infecciones dentales, de acuerdo con la valoración y prescripción del profesional de salud. Su presentación de 1 g por comprimido permite disponer de una concentración elevada en una sola unidad y viene en caja con 10 comprimidos ranurados",
+        "imagen": "/images/Farmavone/product-3.webp",
+        "proximamente": true
+      },
+      {
+        "titulo": "AD PLUS Noche y Día – Antigripal",
+        "descripcion": "Alivio integral para los síntomas del resfrío y la gripe. Ayuda a reducir la fiebre, el dolor leve a moderado, la congestión y la secreción nasal, con fórmulas diferenciadas para el día y la noche.",
+        "imagen": "/images/Farmavone/AD-Plus-product-marting.webp",
+        "proximamente": true
+      },
+      {
+        "titulo": "D-SAL – Descongestionante nasal",
+        "descripcion": "Solución nasal de cloruro de sodio al 3% indicada para la higiene de las fosas nasales en adultos y niños. Ayuda a limpiar las secreciones y aliviar la congestión, obstrucción e irritación nasal.",
+        "imagen": "/logo-simple.webp",
+        "proximamente": true
+      },
+      {
+        "titulo": "HERPESVIR – Aciclovir 5% crema",
+        "descripcion": "Antiviral de uso tópico indicado para el tratamiento de infecciones por Herpes simplex tipo 1 y 2, especialmente lesiones de herpes labial y genital recurrente. Actúa directamente contra el virus del herpes en la zona afectada.",
+        "imagen": "/logo-simple.webp",
+        "proximamente": true
+      }
+    ]
+  },
+  {
+    "id": "mhj",
+    "slug": "mhj",
+    "nombre": "MHJ",
+    "titulo": "PRODUCTOS MHJ",
+    "descripcion": "Productos oncológicos y farmacéuticos MHJ Pharma en Bolivia: Letab, Sorfeg, Trexel e Imvast.",
+    "imagenEncabezado": "/images/product-section.webp",
+    "logo": "/images/logo-mhj.webp",
+    "enListado": true,
+    "mostrarEnlaces": true,
+    "productos": [
+      {
+        "titulo": "LETAB-4 / LETAB-10",
+        "descripcion": "Lenvatinib es un agente antineoplásico que pertenece a la clase de medicamentos llamados inhibidores de la tirosina quinasa. Funciona bloqueando la acción de una célula anormal, evitando su crecimiento y supervivencia.",
+        "imagen": "/images/mhj/letav-product.webp",
+        "link": "https://mhjpharma.com/"
+      },
+      {
+        "titulo": "SORFEG",
+        "descripcion": "Sorafenib que pertenece al grupo de medicamentos denominados inhibidores de multiquinasa. Se utiliza para tratar el cáncer de hígado (carcinoma hepatocelular) y el cáncer de riñón (carcinoma de células renales avanzado) en una etapa avanzada cuando la terapia estándar no ha ayudado a detener la enfermedad o se considera inadecuada. También se utiliza para tratar el cáncer diferenciado de tiroides que no responde al tratamiento con yodo radiactivo.",
+        "imagen": "/images/mhj/sorfeg-product.webp",
+        "link": "https://mhjpharma.com/"
+      },
+      {
+        "titulo": "TREXEL",
+        "descripcion": "La Sertralina es un tipo de antidepresivo que pertenece al grupo de medicamentos inhibidores selectivos de la recaptación de serotonina (ISRS). Está indicado para la depresión, afecciones relacionadas con la ansiedad como el trastorno obsesivo-compulsivo y el trastorno de pánico. El comprimido de 50 mg de Sertralina también se puede usar para tratar el trastorno disfórico premenstrual (depresión e irritabilidad antes del período menstrual en mujeres).",
+        "imagen": "/images/mhj/traxel-product.webp",
+        "link": "https://mhjpharma.com/"
+      },
+      {
+        "titulo": "IMVAST",
+        "descripcion": "La Simvastatina se usa comúnmente para reducir los niveles de colesterol malo (LDL-C) y grasas (triglicéridos) en la sangre. También aumenta los niveles de colesterol bueno (HDL). Mejorar los niveles de colesterol ayuda a disminuir el riesgo de enfermedades cardíacas, accidentes cerebrovasculares y ataques cardíacos.",
+        "imagen": "/images/mhj/imvast-product.webp",
+        "link": "https://mhjpharma.com/"
+      }
+    ]
+  },
+  {
+    "id": "EquiposMedicos",
+    "slug": "EquiposMedicos",
+    "nombre": "Equipos Médicos",
+    "titulo": "EQUIPOS MÉDICOS",
+    "descripcion": "Inyectores de contraste y equipos para imagenología: OptiVantage, OptiOne, OptiStar Elite, Illumena Néo y Ready-Box.",
+    "imagenEncabezado": "/images/product-section.webp",
+    "logo": "/images/equipos-medicos.webp",
+    "enListado": true,
+    "mostrarEnlaces": true,
+    "productos": [
+      {
+        "titulo": "OptiVantage",
+        "descripcion": "El inyector de CT de cabezal doble multiusos OptiVantage® es una solución para múltiples pacientes diseñada para inyectar agentes de contraste utilizados en exámenes médicos de CT. Esta completa solución multiusos incluye el inyector con jeringa OptiVantage®, una gama completa de jeringas y consumibles asociados (manyFill® day-set y línea de pacientes Secufill®), así como servicios y sistemas de apoyo, diseñados y certificados (1) para optimizar el rendimiento de la solución.",
+        "imagen": "/images/optivantage.webp",
+        "link": "https://www.guerbet.com/products-solutions/injectors-accessories-consumables/optistarr-elite"
+      },
+      {
+        "titulo": "OptiVantage Multi-Use",
+        "descripcion": "OptiVantage® de un solo uso y sus consumibles dedicados. Es un plenamente conectado contraste dual-TC de la cabeza del inyector de entrega, diseñado para mantener el ritmo de aumento de las velocidades de escáner CT mientras que también soporta protocolos de inyección más complejas. OptiVantage ® proporciona flexibilidad y es compatible con jeringas precargadas o todos los viales de medios de contraste. Permite exámenes de TC personalizados, utilizando las funciones más avanzadas como OptiBolus®. Junto con el inyector OptiVantage ® , Guerbet ofrece una gama completa de consumibles y servicios diseñados y certificados (1) para optimizar el rendimiento de la solución.",
+        "imagen": "/images/optivantage-multi-use.webp",
+        "link": "https://www.guerbet.com/products-solutions/injectors-accessories-consumables/optivantagetm-multi-use"
+      },
+      {
+        "titulo": "OptiOne",
+        "descripcion": "El inyector de administración de contraste OptiOne ® está diseñado para su uso en múltiples entornos de imágenes, como radioterapia, escáneres de trauma, mamografía y PET CT. Es un inyector de un solo cabezal con todas las funciones compatible con jeringas precargadas y consumibles, que combina la facilidad de uso con la funcionalidad multipropósito. Junto con el inyector OptiOne ® , Guerbet ofrece una gama completa de consumibles y servicios diseñados y certificados (1) para optimizar el rendimiento de la solución.",
+        "imagen": "/images/optione.webp",
+        "link": "https://www.guerbet.com/products-solutions/injectors-accessories-consumables/optionetm"
+      },
+      {
+        "titulo": "OptiStar Elite",
+        "descripcion": "SENCILLO, EFICIENTE, FIABLE OptiStar ® Elite le permitirá realizar exámenes de resonancia magnética de una manera optimizada con funciones diseñadas específicamente. Pedestal de instalación , montaje en techo, móvil. Velocidad de flujo Lado A: jeringas de 60 ml: 0,1–10,0 ml / seg; Jeringas de 10, 15, 20, 30 mL: 0,1–8,0 mL / seg. Lado B: 60 ml de consumibles de un solo uso, jeringas: 0,1–8,0 ml / seg; Jeringas de solución salina precargadas de 125 ml *: 0,1 a 8,0 ml / seg. Límite de presión Jeringas vacías de 60 ml: 150 psi; Jeringas precargadas de 10, 15, 20, 30 ml: 200 psi *; Jeringas de solución salina precargadas de 125 ml: 150 psi. Tamaños de jeringas Jeringas vacías de 60 ml; Jeringas precargadas de 10, 15, 20, 30 ml *; Jeringas de solución salina precargadas de 125 ml.",
+        "imagen": "/images/optistar.webp",
+        "link": "https://www.guerbet.com/products-solutions/injectors-accessories-consumables/optistarr-elite"
+      },
+      {
+        "titulo": "Illumena Néo",
+        "descripcion": "El inyector Illumena ® Néo es un inyector de potencia de medio de contraste de un solo cabezal simple y confiable. Con un solo toque, el usuario puede cambiar fácilmente entre los modos de operación cardíaco, angiográfico, intervencionista y CT. Illumena ® Néo apoya a los profesionales de la salud con un sistema de administración de contraste. Está diseñado para sincronizarse con la mayoría de los principales sistemas de imágenes y realiza procedimientos de inyección única o múltiple. Junto con el inyector Illumena ® Néo, Guerbet ofrece una gama completa de consumibles y servicios.",
+        "imagen": "/images/illumena.webp",
+        "link": "https://www.guerbet.com/products-solutions/injectors-accessories-consumables/optistarr-elite"
+      },
+      {
+        "titulo": "Ready-Box",
+        "descripcion": "Calentador de medios de contraste Ready-Box® Una unidad liviana que proporciona una distribución uniforme del calor, lo que reduce la viscosidad y permite un mayor caudal a menor presión. Esto puede resultar en una mayor comodidad para el paciente mientras se administra el medio de contraste. * * Comité ACR de Medicamentos y Medios de Contraste. Manual de ACR sobre medios de contraste, versión 8. 2012; págs. 29-32.",
+        "imagen": "/images/ready-box.webp",
+        "link": "https://www.guerbet.com/products-solutions/injectors-accessories-consumables/optistarr-elite"
+      }
+    ]
+  },
+  {
+    "id": "TomografiaComputarizada",
+    "slug": "TomografiaComputarizada",
+    "nombre": "Tomografía Computarizada",
+    "titulo": "TOMOGRAFÍA COMPUTARIZADA",
+    "descripcion": "Productos para tomografía computarizada: Xenetix, Optiray, inyectores OptiVantage y OptiOne, Ready-Box y bolsas de enema.",
+    "imagenEncabezado": "/images/product-section.webp",
+    "enListado": false,
+    "mostrarEnlaces": true,
+    "productos": [
+      {
+        "titulo": "Xenetix® / ScanBag® de Xenetix®",
+        "descripcion": "Iobitridol En 1994 Xenetix® obtuvo su primera autorización de comercialización en Francia. Envasado originalmente en viales, también está disponible en forma de bolsa blanda de polipropileno, conocida como ScanBag® by Xenetix®.",
+        "imagen": "/images/xentix.webp",
+        "link": "https://chile.guerbet.com/es-cl/products-solutions/contrast-agents/xenetixr"
+      },
+      {
+        "titulo": "OptiRay®",
+        "descripcion": "loversol Optiray® estuvo disponible por primera vez en 1989 y también estuvo disponible en forma de jeringa precargada para inyección manual o automática en 1996 (Optiject®) en Francia, Bélgica, Luxemburgo y Suiza. Es conocido como Ultraject® en el resto del mundo.",
+        "imagen": "/images/optiray_ioversol.webp",
+        "link": "https://www.guerbet.com/products-solutions/contrast-agents/optirayr"
+      },
+      {
+        "titulo": "OptiVantage® de un solo uso",
+        "descripcion": "El inyector de suministro de contraste de CT de cabezal doble OptiVantage® está diseñado para seguir el ritmo de las velocidades crecientes del escáner de CT y admitir protocolos de inyección más complejos. Es compatible con jeringas precargadas y desechables, lo que brinda flexibilidad y opciones. Junto con el inyector OptiVantage®, Guerbet ofrece una gama completa de productos desechables y servicios diseñados y certificados para optimizar el rendimiento de la solución.",
+        "imagen": "/images/optivantage-resonancia-magnetica.webp",
+        "link": "https://colombia.guerbet.com/es-co/products-solutions/injectors-accessories-consumables/optivantager"
+      },
+      {
+        "titulo": "OptiVantage® Multiuso",
+        "descripcion": "El inyector de administración de contraste de doble cabezal OptiVantage para procedimientos de rayos X está diseñado para seguir el ritmo de las crecientes velocidades del escáner de TC, al mismo tiempo que admite protocolos de inyección más complejos, sin comprometer la seguridad.",
+        "imagen": "/images/guerbet-optivantage-mutli-use-logo.webp",
+        "link": "https://colombia.guerbet.com/es-co/products-solutions/injectors-accessories-consumables/optivantager"
+      },
+      {
+        "titulo": "OptiOne®",
+        "descripcion": "OptiOne® es un inyector de un solo cabezal con todas las funciones compatible con jeringas precargadas y desechables, que combina la facilidad de uso con la funcionalidad multipropósito. Junto con el inyector OptiOne®, Guerbet ofrece una gama completa de productos desechables y servicios diseñados y certificados para optimizar el rendimiento de la solución.",
+        "imagen": "/images/optione-resonancia magnética.webp",
+        "link": "https://www.guerbet.com/products-solutions/injectors-accessories-consumables/optionetm"
+      },
+      {
+        "titulo": "Ready-Box",
+        "descripcion": "Una unidad liviana que proporciona una distribución uniforme del calor y disminuye la viscosidad, lo que permite un mayor caudal a menor presión.",
+        "imagen": "/images/ready-box.webp",
+        "link": "https://www.guerbet.com/products-solutions/injectors-accessories-consumables/ready-box"
+      },
+      {
+        "titulo": "Bolsas de enema gastrointestinal",
+        "descripcion": "Las bolsas de enema gastrointestinal están disponibles para un solo uso en una variedad de diseños semirrígidos y no rígidos.",
+        "imagen": "/images/ready-box.webp",
+        "link": "https://ch.guerbet.com/en-ch/products-solutions/injecteurs-consommables-accessoires/gastrointestinal-enema-bags"
+      }
+    ]
+  },
+  {
+    "id": "ResonanciaMagnetica",
+    "slug": "ResonanciaMagnetica",
+    "nombre": "Resonancia Magnética",
+    "titulo": "RESONANCIA MAGNÉTICA",
+    "descripcion": "Productos para resonancia magnética: Dotarem, inyector OptiStar Elite, accesorios y consumibles de Guerbet.",
+    "imagenEncabezado": "/images/product-section.webp",
+    "enListado": false,
+    "mostrarEnlaces": true,
+    "productos": [
+      {
+        "titulo": "Dotarem®",
+        "descripcion": "Ácido gadotérico – Gadoterato de meglumina Lanzado en 1989 en Francia, Dotarem® está actualmente disponible en más de 70 países",
+        "imagen": "/images/dotarem.webp",
+        "link": "https://go.guerbet.com/l/709593/2022-07-07/33y6sr"
+      },
+      {
+        "titulo": "OptiStar® Elite",
+        "descripcion": "OptiStar® Elite MR Contrast Delivery System es un inyector de medios de contraste de resonancia magnética muy simple y confiable.",
+        "imagen": "/images/optistar_elite.webp",
+        "link": "https://go.guerbet.com/l/709593/2022-07-07/33y6sr"
+      },
+      {
+        "titulo": "Accesorios para resonancia magnética",
+        "descripcion": "Los accesorios de resonancia magnética incluyen una jeringa adaptadora, DOTAclip (un adaptador para la jeringa precargada DOTArem) y DOTAject (soporte para inyección manual de jeringas precargadas Dotarem® y Artirem®).",
+        "imagen": "/images/logo-guerbet.webp",
+        "link": "https://go.guerbet.com/l/709593/2022-07-07/33y6sr"
+      },
+      {
+        "titulo": "Ready-Box",
+        "descripcion": "Una unidad liviana que proporciona una distribución uniforme del calor y disminuye la viscosidad, lo que permite un mayor caudal a menor presión.",
+        "imagen": "/images/ready-box.webp",
+        "link": "https://www.guerbet.com/products-solutions/injectors-accessories-consumables/ready-box"
+      },
+      {
+        "titulo": "Consumibles para diagnóstico por imagen",
+        "descripcion": "Guerbet ofrece una gama completa de consumibles multiusos y de un solo uso para sistemas de administración de contraste de CT, Cath Lab y MRI, diseñados y certificados para optimizar el rendimiento de las soluciones.",
+        "imagen": "/images/consumables.webp",
+        "link": "https://www.guerbet.com/products-solutions/injectors-accessories-consumables/consumables-diagnostic-imaging"
+      }
+    ]
+  },
+  {
+    "id": "LaboratorioCateterismo",
+    "slug": "LaboratorioCateterismo",
+    "nombre": "Laboratorio de Cateterismo",
+    "titulo": "LABORATORIO DE CATETERÍSMO",
+    "descripcion": "Productos para laboratorios de cateterismo: Xenetix, Optiray, inyector Illumena Néo, Ready-Box y Lipiodol.",
+    "imagenEncabezado": "/images/product-section.webp",
+    "enListado": false,
+    "mostrarEnlaces": true,
+    "productos": [
+      {
+        "titulo": "Xenetix® / ScanBag® de Xenetix®",
+        "descripcion": "Iobitridol En 1994 Xenetix® obtuvo su primera autorización de comercialización en Francia. Envasado originalmente en viales, también está disponible en forma de bolsa blanda de polipropileno, conocida como ScanBag® by Xenetix®.",
+        "imagen": "/images/xentix.webp",
+        "link": "https://chile.guerbet.com/es-cl/products-solutions/contrast-agents/xenetixr"
+      },
+      {
+        "titulo": "OptiRay®",
+        "descripcion": "loversol Optiray® estuvo disponible por primera vez en 1989 y también estuvo disponible en forma de jeringa precargada para inyección manual o automática en 1996 (Optiject®) en Francia, Bélgica, Luxemburgo y Suiza. Es conocido como Ultraject® en el resto del mundo.",
+        "imagen": "/images/optiray_ioversol.webp",
+        "link": "https://www.guerbet.com/products-solutions/contrast-agents/optirayr"
+      },
+      {
+        "titulo": "Illumena® Néo",
+        "descripcion": "Inyector de administración de contraste multimodo con modos cardíaco, angiográfico y CT. Junto con el inyector Illumena® Néo, Guerbet ofrece una gama completa de desechables y servicios diseñados y certificados para optimizar el rendimiento de la solución.",
+        "imagen": "/images/illumena_neo.webp",
+        "link": "https://www.guerbet.com/products-solutions/injectors-accessories-consumables/illumenar-neo"
+      },
+      {
+        "titulo": "Ready-Box",
+        "descripcion": "Una unidad liviana que proporciona una distribución uniforme del calor y disminuye la viscosidad, lo que permite un mayor caudal a menor presión.",
+        "imagen": "/images/ready-box.webp",
+        "link": "https://www.guerbet.com/products-solutions/injectors-accessories-consumables/ready-box"
+      },
+      {
+        "titulo": "Consumibles para diagnóstico por imagen",
+        "descripcion": "Guerbet ofrece una gama completa de consumibles multiusos y de un solo uso para sistemas de administración de contraste de CT, Cath Lab y MRI, diseñados y certificados para optimizar el rendimiento de las soluciones.",
+        "imagen": "/images/consumables.webp",
+        "link": "https://www.guerbet.com/products-solutions/injectors-accessories-consumables/consumables-diagnostic-imaging"
+      },
+      {
+        "titulo": "Lipiodol® Ultra Fluido",
+        "descripcion": "Ésteres etílicos yodados de ácidos grasos de aceite de semilla de amapola. Lipiodol® Ultra Fluid, descubierto por Marcel Guerbet en 1901, fue el primer agente de contraste yodado lanzado en el mundo. Se utilizó por primera vez en radiología en Francia en 1921. Actualmente, Lipiodol® Ultra Fluid se utiliza principalmente en radiología intervencionista y salud de la mujer. Lipiodol® Ultra Fluid está disponible en 47 países.",
+        "imagen": "/images/lipiodol-1.webp",
+        "link": "https://www.guerbet.com/products-solutions/pharmaceutical-drugs/lipiodolr-ultra-fluid"
+      }
+    ]
+  },
+  {
+    "id": "SolucionesDigitales",
+    "slug": "SolucionesDigitales",
+    "nombre": "Soluciones Digitales",
+    "titulo": "SOLUCIONES DIGITALES",
+    "descripcion": "Soluciones digitales Guerbet: Contrast & Care y Dose & Care para gestionar inyecciones de contraste y dosis de radiación.",
+    "imagenEncabezado": "/images/product-section.webp",
+    "enListado": false,
+    "mostrarEnlaces": true,
+    "productos": [
+      {
+        "titulo": "Contrast & Care®",
+        "descripcion": "Contrast & Care® es una solución de administración de inyecciones de productos de contraste que permite a los centros de imágenes recopilar, archivar, examinar y compartir datos de inyecciones, incluidos datos sobre productos de contraste, eventos adversos, actividad del inyector, información sobre la tasa de filtración glomerular estimada y otros factores de riesgo antes de una examen clínico.",
+        "imagen": "/images/contrast_care.webp",
+        "link": "https://www.guerbet.com/products-solutions"
+      },
+      {
+        "titulo": "Dose & Care®",
+        "descripcion": "Dose & Care ™ es una solución digital de última generación para monitorear la exposición del paciente a los rayos X que recopila datos de todas las modalidades ionizantes (por ejemplo, TC, rayos X, fluoroscopia, mamografía) y proporciona un registro de la exposición del paciente.",
+        "imagen": "/images/dose_care.webp",
+        "link": "https://www.guerbet.com/products-solutions"
+      }
+    ]
+  },
+  {
+    "id": "RadiologiaIntervencional",
+    "slug": "RadiologiaIntervencional",
+    "nombre": "Radiología Intervencional",
+    "titulo": "RADIOLOGÍA INTERVENCIONAL",
+    "descripcion": "Productos para radiología intervencional: Lipiodol Ultra Fluido, Vectorio y microcatéteres DraKon y SeQure.",
+    "imagenEncabezado": "/images/product-section.webp",
+    "enListado": false,
+    "mostrarEnlaces": true,
+    "productos": [
+      {
+        "titulo": "Lipiodol® Ultra Fluido",
+        "descripcion": "Ésteres etílicos yodados de ácidos grasos de aceite de semilla de amapola. Lipiodol® Ultra Fluid, descubierto por Marcel Guerbet en 1901, fue el primer agente de contraste yodado lanzado en el mundo. Se utilizó por primera vez en radiología en Francia en 1921. Actualmente, Lipiodol® Ultra Fluid se utiliza principalmente en radiología intervencionista y salud de la mujer. Lipiodol® Ultra Fluid está disponible en 47 países.",
+        "imagen": "/images/lipiodol-1.webp",
+        "link": "https://www.guerbet.com/products-solutions/pharmaceutical-drugs/lipiodolr-ultra-fluid"
+      },
+      {
+        "titulo": "Vectorio®",
+        "descripcion": "Vectorio® es un sistema exclusivo de mezcla e inyección para quimioembolización transarterial convencional (cTACE) que consta de un conjunto de dispositivos médicos Lipiodol® Ultra Fluid resistentes que incluyen jeringas, llaves de paso patentadas y dispositivos de muestreo.",
+        "imagen": "/images/vectorio.webp",
+        "link": "https://www.guerbet.com/products-solutions"
+      },
+      {
+        "titulo": "Microcatéteres DraKon ™",
+        "descripcion": "DraKon ™ es un microcatéter estándar adaptado para cualquier embolización periférica (incluido cTACE). DraKon ™ está autorizado para su comercialización en Estados Unidos y Europa. También están registrados en Australia, Brasil, Hong Kong, Israel, Nueva Zelanda, Perú, Tailandia y Turquía.",
+        "imagen": "/images/drakon.webp",
+        "link": "https://www.guerbet.com/products-solutions"
+      },
+      {
+        "titulo": "Microcatéteres SeQure®",
+        "descripcion": "SeQure® es un microcatéter para la embolización de vasos periféricos que está destinado a la infusión de medios de contraste en todos los vasos periféricos, la infusión de fármacos en la terapia intraarterial y la infusión de materiales embólicos.",
+        "imagen": "/images/sequre.webp",
+        "link": "https://www.guerbet.com/products-solutions"
+      }
+    ]
+  },
+  {
+    "id": "SaludMujer",
+    "slug": "SaludMujer",
+    "nombre": "Salud de la Mujer",
+    "titulo": "SALUD DE LA MUJER",
+    "descripcion": "Productos para la salud de la mujer: Lipiodol Ultra Fluido y Patente Azul V.",
+    "imagenEncabezado": "/images/product-section.webp",
+    "enListado": false,
+    "mostrarEnlaces": true,
+    "productos": [
+      {
+        "titulo": "Lipiodol® Ultra Fluido",
+        "descripcion": "Ésteres etílicos yodados de ácidos grasos de aceite de semilla de amapola. Lipiodol® Ultra Fluid, descubierto por Marcel Guerbet en 1901, fue el primer agente de contraste yodado lanzado en el mundo. Se utilizó por primera vez en radiología en Francia en 1921. Actualmente, Lipiodol® Ultra Fluid se utiliza principalmente en radiología intervencionista y salud de la mujer. Lipiodol® Ultra Fluid está disponible en 47 países.",
+        "imagen": "/images/lipiodol-1.webp",
+        "link": "https://www.guerbet.com/products-solutions/pharmaceutical-drugs/lipiodolr-ultra-fluid"
+      },
+      {
+        "titulo": "Patente Azul V",
+        "descripcion": "Sal sódica Patent Blue V Patent Blue V, que no es un agente de contraste sino un tinte, se lanzó al mercado belga en 1971.",
+        "imagen": "/images/patent_blue_v.webp",
+        "link": "https://www.guerbet.com/products-solutions/pharmaceutical-drugs/lipiodolr-ultra-fluid"
+      }
+    ]
+  }
+]

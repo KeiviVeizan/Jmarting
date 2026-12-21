@@ -1,0 +1,50 @@
+name: Deploy a SiteGround
+
+# Se ejecuta en cada push a main (incluidos los commits que hace el panel /admin)
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      # Si lineas.json tiene un error, el build falla y NO se despliega nada
+      - name: Build
+        run: npm run build
+
+      - name: Subir el sitio (dist/) a public_html
+        uses: burnett01/rsync-deployments@7.0.1
+        with:
+          switches: -avzr --delete --exclude=admin/ --exclude=.well-known/ --exclude=cgi-bin/
+          path: dist/
+          remote_path: ${{ secrets.SG_PATH }}
+          remote_host: ${{ secrets.SG_HOST }}
+          remote_port: ${{ secrets.SG_PORT }}
+          remote_user: ${{ secrets.SG_USER }}
+          remote_key: ${{ secrets.SG_SSH_KEY }}
+
+      - name: Subir el panel admin/ (sin config.php)
+        uses: burnett01/rsync-deployments@7.0.1
+        with:
+          switches: -avzr --exclude=config.php --exclude=README.md --exclude=config.example.php
+          path: admin/
+          remote_path: ${{ secrets.SG_PATH }}/admin/
+          remote_host: ${{ secrets.SG_HOST }}
+          remote_port: ${{ secrets.SG_PORT }}
+          remote_user: ${{ secrets.SG_USER }}
+          remote_key: ${{ secrets.SG_SSH_KEY }}

@@ -6,7 +6,7 @@ const MoreInformationContact = [
     telf: [
       { num: " 591-(2)2711554", href: "https://wa.me/59122711554" },
       { num: "78972225", href: "https://wa.me/59178972225" },
-      { num: "78972220", hrer: "https://wa.me/59178972220" },
+      { num: "78972220", href: "https://wa.me/59178972220" },
     ],
     mail: [
       {
@@ -72,15 +72,7 @@ import Encabezado from "../Components/Encabezado.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 
-<html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/png+xml" href="/logo-simple.webp" />
-    <title>Contacto</title>
-  </head>
-  <body>
-    <BaseLayout>
+<BaseLayout title="Contacto" description="Contacta a Importadora Marting: oficina central en La Paz, servicio técnico y sucursales en Cochabamba, Santa Cruz y Sucre. Teléfonos, correos y formulario.">
       <Encabezado image="/images/contacto-section.webp" title="CONTACTO" />
       <section class="inf1-contacto">
         <article class="inf-contact1 animate-slide-left">
@@ -95,7 +87,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
                       {contact.mail?.map((mails) => (
                         <div class="correo">
                           <h4>Correo: </h4>
-                          <a href={mails.href} target="_blank">
+                          <a href={mails.href}>
                             {mails.gmail}
                           </a>
                         </div>
@@ -103,8 +95,8 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
                       {contact.telf?.map((number) => (
                         <div class="telefono">
-                          <h4>Telefono: </h4>
-                          <a href={number.href} target="_blank">
+                          <h4>Teléfono: </h4>
+                          <a href={number.href} target="_blank" rel="noopener noreferrer">
                             {number.num}
                           </a>
                         </div>
@@ -125,27 +117,35 @@ import BaseLayout from "../layouts/BaseLayout.astro";
             <fieldset>
               <legend>Nos contactamos contigo</legend>
               <div class="formulario-contact">
+                <label class="sr-only" for="contacto-nombre">Nombre</label>
                 <input
                   type="text"
+                  id="contacto-nombre"
                   name="nombre"
                   placeholder="Nombre"
-                  required="True"
+                  autocomplete="name"
+                  required
                 />
+                <label class="sr-only" for="contacto-correo">Correo electrónico</label>
                 <input
                   type="email"
-                  placeholder="Correo Electronico"
+                  id="contacto-correo"
+                  placeholder="Correo electrónico"
                   name="correo"
-                  required="True"
+                  autocomplete="email"
+                  required
                 />
+                <label class="sr-only" for="contacto-telefono">Número de teléfono</label>
                 <input
-                  type="number"
-                  placeholder="Numero de Telefono"
+                  type="tel"
+                  id="contacto-telefono"
+                  placeholder="Número de teléfono"
                   name="telefono"
-                  required="true"
+                  autocomplete="tel"
+                  required
                 />
-                <textarea name="Mensaje" id="" placeholder="Mensaje" rows="3"
-                ></textarea>
-                <br />
+                <label class="sr-only" for="contacto-mensaje">Mensaje</label>
+                <textarea name="Mensaje" id="contacto-mensaje" placeholder="Mensaje" rows="3" required></textarea>
                 <input type="submit" value="Enviar" id="Enviar" />
               </div>
             </fieldset>
@@ -153,8 +153,6 @@ import BaseLayout from "../layouts/BaseLayout.astro";
         </article>
       </section>
     </BaseLayout>
-  </body>
-</html>
 <style>
   * {
     margin: 0;

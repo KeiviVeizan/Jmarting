@@ -1,38 +1,88 @@
 ---
-import Footer from "../Components/Footer.astro"
-import Header from "../Components/Header.astro"
-import PedidoButton from "../Components/PedidoButton.astro"
+import Footer from "../Components/Footer.astro";
+import Header from "../Components/Header.astro";
+import PedidoButton from "../Components/PedidoButton.astro";
+
+interface Props {
+  title?: string;
+  description?: string;
+  image?: string;
+  noindex?: boolean;
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
+}
+
+const SITE_NAME = "Importadora Marting";
+const DEFAULT_DESCRIPTION =
+  "Somos importadora Marting y te traemos equipos y medios de contraste radiológico, productos de alta calidad para Imagenología Médica en Bolivia.";
+
+const {
+  title,
+  description = DEFAULT_DESCRIPTION,
+  image = "/images/image-principal.webp",
+  noindex = false,
+  jsonLd,
+} = Astro.props;
+
+const fullTitle = title && title !== SITE_NAME ? `${title} | ${SITE_NAME}` : SITE_NAME;
+const base = Astro.site ?? new URL(Astro.url.origin);
+const canonical = new URL(Astro.url.pathname, base).href;
+const ogImage = new URL(image, base).href;
+const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 ---
+<!doctype html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="generator" content={Astro.generator} />
+  <title>{fullTitle}</title>
+  <meta name="description" content={description}>
+  <link rel="canonical" href={canonical}>
+  {noindex && <meta name="robots" content="noindex, nofollow">}
+
+  <link rel="icon" type="image/webp" href="/logo-simple.webp" />
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content={SITE_NAME}>
+  <meta property="og:locale" content="es_BO">
+  <meta property="og:title" content={fullTitle}>
+  <meta property="og:description" content={description}>
+  <meta property="og:url" content={canonical}>
+  <meta property="og:image" content={ogImage}>
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content={fullTitle}>
+  <meta name="twitter:description" content={description}>
+  <meta name="twitter:image" content={ogImage}>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bebas+Neue&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/png+xml" href="/logo-simple.webp" />
-  <meta name="description" content="Somos importadora Marting y te traemos equipos y medios de contraste radiológico, productos de alta calidad para Imagenología Médica en Bolivia."/>
-  <title>Importadora Marting</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+
+  <slot name="head" />
+
+  {jsonLdList.map((data) => (
+    <script type="application/ld+json" set:html={JSON.stringify(data)} />
+  ))}
+
+  <!-- Las animaciones y el preloader solo se activan si hay JS y el usuario no pidió menos movimiento -->
+  <script is:inline>
+    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      document.documentElement.classList.add("js");
+    }
+  </script>
+
   <style is:global>
-    /* Estado inicial oculto para elementos animados */
-    .split-letter {
-      display: inline-block;
-      opacity: 0;
-    }
-    .animate-fade,
-    .animate-slide,
-    .animate-slide-left,
-    .animate-slide-right,
-    .animate-title,
-    .animate-footer {
-      opacity: 0;
-    }
-    .animate-card .card-home {
-      opacity: 0;
-    }
-    .animate-reveal {
-      opacity: 0;
-    }
+    /* Estado inicial oculto SOLO cuando las animaciones están activas */
+    html.js .split-letter { display: inline-block; opacity: 0; }
+    html.js .animate-fade,
+    html.js .animate-slide,
+    html.js .animate-slide-left,
+    html.js .animate-slide-right,
+    html.js .animate-title,
+    html.js .animate-footer,
+    html.js .animate-reveal { opacity: 0; }
+    html.js .animate-card .card-home { opacity: 0; }
+
     /* Línea decorativa para títulos animados */
     .title-line {
       display: block;
@@ -40,24 +90,71 @@ import PedidoButton from "../Components/PedidoButton.astro"
       height: 3px;
       background: #da3a32;
       margin: 0.5rem auto 0;
-      transform: scaleX(0);
-      transform-origin: left;
+    }
+    html.js .title-line { transform: scaleX(0); transform-origin: left; }
+
+    /* Accesibilidad: enlace para saltar al contenido */
+    .skip-link {
+      position: fixed;
+      top: -4rem;
+      left: 1rem;
+      z-index: 10000;
+      padding: 0.7rem 1.2rem;
+      background: #3e458d;
+      color: #fff;
+      border-radius: 0.5rem;
+      font-family: "Lato", sans-serif;
+      font-weight: 700;
+      text-decoration: none;
+      transition: top 0.2s ease;
+    }
+    .skip-link:focus { top: 1rem; }
+
+    /* Accesibilidad: foco visible para teclado */
+    :focus-visible {
+      outline: 3px solid #3e458d;
+      outline-offset: 3px;
+    }
+
+    /* Texto solo para lectores de pantalla */
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    /* Accesibilidad: respetar "reducir movimiento" */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-delay: 0s !important;
+        animation-iteration-count: 1 !important;
+        animation-timeline: auto !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
     }
   </style>
 </head>
 <body class="preloader-active">
-<div class="pruebas">
-  <Header/>
-    <main>
-      <div id="responsive">
-        <img id="loader-logo" src="/logo-simple.webp" alt="Logo" />
-      </div>
+  <a href="#contenido" class="skip-link">Saltar al contenido</a>
+  <div id="preloader" aria-hidden="true">
+    <img id="loader-logo" src="/logo-simple.webp" alt="" width="80" height="84" />
+  </div>
+  <div class="responsive">
+    <Header/>
+    <main id="contenido" tabindex="-1">
       <slot/>
     </main>
     <PedidoButton/>
     <Footer/>
-</div>
-  
+  </div>
 </body>
 </html>
 <style>
@@ -66,78 +163,92 @@ import PedidoButton from "../Components/PedidoButton.astro"
     min-height: 100dvh;
     grid-template-rows: auto 1fr auto;
   }
-/* Bloquear scroll mientras el preloader está activo */
-body.preloader-active {
-  overflow: hidden;
-  height: 100vh;
-  height: 100dvh;
-}
+  main:focus { outline: none; }
 
-#preloader {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100vw;
-  height: 100vh;
-  height: 100dvh;
-  background-color: white;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  z-index: 9999;
-  transition: opacity 0.5s ease, visibility 0.5s ease;
-}
+  /* El preloader y el bloqueo de scroll solo existen si hay JS activo */
+  #preloader { display: none; }
 
-#loader-logo {
-  width: 80px;
-  height: auto;
-  animation: pulse 1s ease-in-out infinite;
-  filter: drop-shadow(0 0 10px rgba(218, 58, 50, 0.3));
-}
+  :global(html.js) #preloader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    height: 100dvh;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    transition: opacity 0.4s ease, visibility 0.4s ease;
+  }
+  :global(html.js) body.preloader-active {
+    overflow: hidden;
+    height: 100vh;
+    height: 100dvh;
+  }
 
-/* Palpitación */
-@keyframes pulse {
-  0%, 100% {
-    transform: scale(1);
+  #loader-logo {
+    width: 80px;
+    height: auto;
+    animation: pulse 1s ease-in-out infinite;
     filter: drop-shadow(0 0 10px rgba(218, 58, 50, 0.3));
   }
-  50% {
-    transform: scale(1.2);
-    filter: drop-shadow(0 0 20px rgba(218, 58, 50, 0.6));
+
+  /* Palpitación */
+  @keyframes pulse {
+    0%, 100% {
+      transform: scale(1);
+      filter: drop-shadow(0 0 10px rgba(218, 58, 50, 0.3));
+    }
+    50% {
+      transform: scale(1.2);
+      filter: drop-shadow(0 0 20px rgba(218, 58, 50, 0.6));
+    }
   }
-}
 
-/* Clase para moverlo arriba a la izquierda */
-#preloader.loaded #loader-logo {
-  position: fixed;
-  top: 1rem; /* Igual a tu header */
-  left: 1rem;
-  width: 40px;
-  animation: none;
-  transform: scale(1);
-}
+  :global(html.js) #preloader.loaded #loader-logo {
+    position: fixed;
+    top: 1rem;
+    left: 1rem;
+    width: 40px;
+    animation: none;
+    transform: scale(1);
+  }
 
-/* Cuando termina la transición, ocultamos el preloader */
-#preloader.loaded {
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
-}
+  :global(html.js) #preloader.loaded {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
 </style>
 <script is:inline>
-  window.addEventListener("load", () => {
-    const preloader = document.getElementById("preloader");
-    preloader.classList.add("loaded");
-
-    setTimeout(() => {
-      preloader.remove();
-      // Desbloquear scroll y forzar al top
-      document.body.classList.remove("preloader-active");
-      window.scrollTo(0, 0);
-    }, 1000);
-  });
+  (function () {
+    var finished = false;
+    function finish() {
+      if (finished) return;
+      finished = true;
+      var preloader = document.getElementById("preloader");
+      if (preloader) preloader.classList.add("loaded");
+      setTimeout(function () {
+        if (preloader) preloader.remove();
+        document.body.classList.remove("preloader-active");
+        window.scrollTo(0, 0);
+      }, 500);
+    }
+    if (document.readyState === "complete") finish();
+    else window.addEventListener("load", finish);
+    // Red lenta: nunca dejar la página bloqueada más de 3 s
+    setTimeout(finish, 3000);
+    // Si el script de animaciones no cargó (error, red, caché), mostrar todo el contenido
+    setTimeout(function () {
+      if (!window.__animReady) {
+        document.documentElement.classList.remove("js");
+        finish();
+      }
+    }, 5000);
+  })();
 </script>
 <script>
   import '../scripts/animations.js';
 </script>
-

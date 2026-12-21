@@ -1,70 +1,78 @@
 ---
+const path = Astro.url.pathname.replace(/\/$/, "") || "/";
+const links = [
+  { href: "/", label: "Inicio" },
+  { href: "/about-us", label: "Acerca de Nosotros" },
+  { href: "/products", label: "Productos", prefixes: ["/Productos"] },
+  { href: "/farmacovigilancia", label: "Farmacovigilancia", prefixes: ["/formularios"] },
+  { href: "/noticias-eventos", label: "Noticias y Eventos" },
+  { href: "/contact", label: "Contacto" },
+];
+const isActive = (l: { href: string; prefixes?: string[] }) =>
+  l.href === "/"
+    ? path === "/"
+    : path === l.href || path.startsWith(l.href + "/") || (l.prefixes ?? []).some((p) => path.startsWith(p));
 ---
-<html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Header Responsive</title>
-  </head>
-  <body>
-    <header>
-      <nav class="navegation">
-        <a href="/" class="logo">
-          <img src="/logo-principal.webp" alt="Logo Marting" />
-        </a>
-        <div class="hamburger" id="hamburger">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
-        <ul class="nav-links" id="nav-links">
-          <li><a href="/" class="nav-link">Inicio</a></li>
-          <li><a href="/about-us" class="nav-link">Acerca de Nosotros</a></li>
-          <li><a href="/products" class="nav-link">Productos</a></li>
-          <li><a href="/farmacovigilancia" class="nav-link">Farmacovigilancia</a></li>
-          <li><a href="/notice&events" class="nav-link">Noticias y Eventos</a></li>
-          <li><a href="/contact" class="nav-link">Contacto</a></li>
-        </ul>
-      </nav>
-    </header>
+<header>
+  <nav class="navegation" aria-label="Principal">
+    <a href="/" class="logo" aria-label="Importadora Marting, ir al inicio">
+      <img src="/logo-principal.webp" alt="Logo Marting" width="160" height="39" />
+    </a>
+    <button
+      type="button"
+      class="hamburger"
+      id="hamburger"
+      aria-label="Abrir menú"
+      aria-expanded="false"
+      aria-controls="nav-links"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      {links.map((l) => (
+        <li>
+          <a href={l.href} class={`nav-link${isActive(l) ? " active" : ""}`} aria-current={isActive(l) ? "page" : undefined}>
+            {l.label}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </nav>
+</header>
 
-    <script>
-      document.addEventListener('DOMContentLoaded', () => {
-        const hamburger = document.getElementById("hamburger");
-        const navLinks = document.getElementById("nav-links");
-        const links = document.querySelectorAll(".nav-link");
+<script>
+  const hamburger = document.getElementById("hamburger") as HTMLButtonElement | null;
+  const navLinks = document.getElementById("nav-links");
 
-        hamburger.addEventListener("click", () => {
-          hamburger.classList.toggle("open");
-          navLinks.classList.toggle("active");
-        });
+  function setMenu(open: boolean) {
+    if (!hamburger || !navLinks) return;
+    hamburger.classList.toggle("open", open);
+    navLinks.classList.toggle("active", open);
+    hamburger.setAttribute("aria-expanded", String(open));
+    hamburger.setAttribute("aria-label", open ? "Cerrar menú" : "Abrir menú");
+  }
 
-        // Marcar el link activo según la página actual
-        const currentPath = window.location.pathname;
-
-        links.forEach(link => {
-          const linkPath = new URL(link.href).pathname;
-
-          // Comparación exacta o si comienza con la ruta
-          if (currentPath === linkPath ||
-              (linkPath !== '/' && currentPath.startsWith(linkPath))) {
-            link.classList.add("active");
-          }
-        });
-      });
-    </script>
-  </body>
-</html>
+  hamburger?.addEventListener("click", () => {
+    setMenu(hamburger.getAttribute("aria-expanded") !== "true");
+  });
+  navLinks?.addEventListener("click", (e) => {
+    if ((e.target as HTMLElement).closest("a")) setMenu(false);
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && hamburger?.getAttribute("aria-expanded") === "true") {
+      setMenu(false);
+      hamburger.focus();
+    }
+  });
+</script>
 
 <style>
   * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-  }
-
-  body {
-    font-family: "Segoe UI", sans-serif;
   }
 
   header {
@@ -177,6 +185,9 @@
     justify-content: space-between;
     width: 28px;
     height: 21px;
+    padding: 0;
+    border: 0;
+    background: none;
     cursor: pointer;
     z-index: 2000;
   }

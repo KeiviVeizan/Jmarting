@@ -22,3 +22,9 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# archivos temporales de Claude
+tmpclaude-*
+
+# configuración secreta del panel
+admin/config.php

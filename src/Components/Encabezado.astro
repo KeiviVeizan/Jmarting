@@ -1,29 +1,13 @@
 ---
 const { image, title } = Astro.props;
 ---
-<html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/png+xml" href="/logo-simple.webp" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Encabezado-page</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bebas+Neue&family=Kanit:wght@400;700&family=Lato:wght@400;700&display=swap"
-      rel="stylesheet"
-    />
-  </head>
-  <body>
-    <section class="Encabezado-section">
-      <img src={image} alt="Imagen de fondo de la sección" class="encabezado-img" />
+<section class="Encabezado-section">
+      <img src={image} alt="" class="encabezado-img" width="1536" height="1024" fetchpriority="high" decoding="async" />
       <div class="Encabezado-overlay"></div>
       <div class="Encabezado-content">
-        <h2 class="animate-slide">{title}</h2>
+        <h1 class="animate-slide">{title}</h1>
       </div>
     </section>
-  </body>
-</html>
 
 <style>
   * {
@@ -74,7 +58,7 @@ const { image, title } = Astro.props;
     text-align: center;
   }
 
-  .Encabezado-content h2 {
+  .Encabezado-content h1 {
     color: white;
     font-size: 2.5rem;
     font-family: "Bebas Neue", sans-serif;
@@ -83,19 +67,19 @@ const { image, title } = Astro.props;
 
   /* Responsive */
   @media (min-width: 768px) {
-    .Encabezado-content h2 {
+    .Encabezado-content h1 {
       font-size: 4rem;
     }
   }
 
   @media (min-width: 1024px) {
-    .Encabezado-content h2 {
+    .Encabezado-content h1 {
       font-size: 6rem;
     }
   }
 
   @media (min-width: 1440px) {
-    .Encabezado-content h2 {
+    .Encabezado-content h1 {
       font-size: 8rem;
     }
   }

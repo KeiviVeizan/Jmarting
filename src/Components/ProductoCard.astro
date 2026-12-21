@@ -1,0 +1,57 @@
+---
+interface Props {
+  producto: {
+    titulo: string;
+    descripcion: string;
+    imagen: string;
+    alt?: string;
+    link?: string;
+    proximamente?: boolean;
+    size?: { width: number; height: number } | null;
+  };
+  mostrarEnlace?: boolean;
+  completa?: boolean; // muestra la descripción completa (líneas propias)
+}
+const { producto, mostrarEnlace = true, completa = false } = Astro.props;
+const clases = ["producto-card", completa ? "full-content" : "", producto.proximamente ? "coming-soon" : ""]
+  .filter(Boolean)
+  .join(" ");
+---
+<article class={clases}>
+  {producto.proximamente && (
+    <span class="badge">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <circle cx="12" cy="12" r="10" />
+        <path d="M12 6v6l4 2" />
+      </svg>
+      PRÓXIMAMENTE
+    </span>
+  )}
+  <img
+    src={producto.imagen}
+    alt={producto.alt ?? producto.titulo}
+    width={producto.size?.width}
+    height={producto.size?.height}
+    loading="lazy"
+    decoding="async"
+  />
+  <h2>{producto.titulo}</h2>
+  <p>{producto.descripcion}</p>
+  {producto.proximamente ? (
+    <div class="notify">
+      <span>¡Mantente al tanto!</span>
+      <small>Te avisaremos cuando esté disponible.</small>
+    </div>
+  ) : (
+    mostrarEnlace && producto.link && (
+      <a
+        href={producto.link}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label={`Ver más información de ${producto.titulo} (se abre en una pestaña nueva)`}
+      >
+        Ver más información del producto
+      </a>
+    )
+  )}
+</article>

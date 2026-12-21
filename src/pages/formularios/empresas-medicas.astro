@@ -3,14 +3,7 @@ import Encabezado from "../../Components/Encabezado.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 
 ---
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Formulario para Empresas Médicas</title>
-</head>
-<body>
-  <BaseLayout>
+<BaseLayout title="Formulario para empresas médicas" description="Formulario de farmacovigilancia para empresas médicas: reporta eventos adversos de productos Marting.">
     <Encabezado image="/images/farmacovigilancia-section.webp" title="EMPRESAS MÉDICAS"/>
     <section class="Form-empreas">
         <h2>
@@ -255,8 +248,6 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
         </form>
     </section>
   </BaseLayout>
-</body>
-</html>
 <style>
     * {
   box-sizing: border-box;
